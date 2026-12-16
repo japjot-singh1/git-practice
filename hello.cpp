@@ -1,6 +1,6 @@
 #include <iostream>
 using namespace std;
 int main(){
-    cout << "hello github!";
+    cout << "i m learning dsa!!!";
     return 0;
 }
